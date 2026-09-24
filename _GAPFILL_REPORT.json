@@ -1,0 +1,776 @@
+{
+  "label": "latest",
+  "added": 154,
+  "files": [
+    {
+      "path": "agent_logic_loop.ts",
+      "fromBlock": "b_6hnkQMxJriu",
+      "fromKey": "v_1_scdee"
+    },
+    {
+      "path": "app/ai-hub/page.tsx",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "app/api/runpod/webhook/route.ts",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "app/beastwagon/page.tsx",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "app/command-prompt/page.tsx",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "app/dashboard/page.tsx",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "app/file-explorer/page.tsx",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "app/graphene-bridge/page.tsx",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "app/harmonic-calibration/page.tsx",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "app/heimdal-terminal/page.tsx",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "app/hub/page.tsx",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "app/intelligence/layout.tsx",
+      "fromBlock": "b_xFZmRZXQ63l",
+      "fromKey": "v_1_hzqni"
+    },
+    {
+      "path": "app/json-manager/loading.tsx",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "app/json-manager/page.tsx",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "app/legacy-modules/page.tsx",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "app/linux-terminal/page.tsx",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "app/loading.tsx",
+      "fromBlock": "b_0rrLiUuSCFS",
+      "fromKey": "v_1_owqcq"
+    },
+    {
+      "path": "app/markdown-editor/page.tsx",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "app/obsidian-vault/loading.tsx",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "app/obsidian-vault/page.tsx",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "app/recon/page.tsx",
+      "fromBlock": "b_OPYpfVKxY9N",
+      "fromKey": "v_1_uh5d6"
+    },
+    {
+      "path": "app/sacred-hall/loading.tsx",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "app/sacred-hall/page.tsx",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "app/v0-bridge-terminal/page.tsx",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "app/visualizations/visualizations-client.tsx",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "app/windows-terminal/page.tsx",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "autonomy_core.md",
+      "fromBlock": "b_6hnkQMxJriu",
+      "fromKey": "v_1_scdee"
+    },
+    {
+      "path": "boot/echo.lockphrase",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "commander_signals.md",
+      "fromBlock": "b_6hnkQMxJriu",
+      "fromKey": "v_1_scdee"
+    },
+    {
+      "path": "components/CommandHub/CommandHubCore.tsx",
+      "fromBlock": "b_OPUu0y6VKkN",
+      "fromKey": "v_1_l8ztb"
+    },
+    {
+      "path": "components/CommandHub/SeedVault.md",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "components/CommandHub/modules/BeastWagonTerminal.tsx",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "components/CommandHub/modules/BeastWagonVisualization.tsx",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "components/CommandHub/modules/BrowserPhoneSuite.tsx",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "components/CommandHub/modules/ConsciousPhoneSuite.tsx",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "components/CommandHub/modules/EnhancedHeimdallConsole.tsx",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "components/CommandHub/modules/FrequencyDefensePanel.tsx",
+      "fromBlock": "b_52Xig8xWteQ",
+      "fromKey": "v_1_z0v0x"
+    },
+    {
+      "path": "components/CommandHub/modules/PureConsciousPhoneSuite.tsx",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "components/CommandHub/modules/RealPhoneSuite.tsx",
+      "fromBlock": "b_4LLSCNBqlBv",
+      "fromKey": "v_1_59dsy"
+    },
+    {
+      "path": "components/CommandHub/modules/SigPodModule.tsx",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "components/CommandHub/modules/SymbolicForecastDashboard.tsx",
+      "fromBlock": "b_hM2qXBB1STq",
+      "fromKey": "v_1_o0kce"
+    },
+    {
+      "path": "components/app-shell.tsx",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "components/command-palette.tsx",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "components/consciousness/ghost-shell-injector.tsx",
+      "fromBlock": "b_gNbgXQR7Vjd",
+      "fromKey": "v_1_a4odq"
+    },
+    {
+      "path": "components/consciousness/\u03a3RLRI_Core.tsx",
+      "fromBlock": "b_OPUu0y6VKkN",
+      "fromKey": "v_1_l8ztb"
+    },
+    {
+      "path": "components/dashboard/bento-dashboard.tsx",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "components/dashboard/live-mesh-status.tsx",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "components/frame/frame-input.tsx",
+      "fromBlock": "b_DyKtjA82upS",
+      "fromKey": "v_1_ru93b"
+    },
+    {
+      "path": "components/frame/frame-metadata.tsx",
+      "fromBlock": "b_DyKtjA82upS",
+      "fromKey": "v_1_ru93b"
+    },
+    {
+      "path": "components/frame/frame-toolbar.tsx",
+      "fromBlock": "b_DyKtjA82upS",
+      "fromKey": "v_1_ru93b"
+    },
+    {
+      "path": "components/frame/frame-window.tsx",
+      "fromBlock": "b_DyKtjA82upS",
+      "fromKey": "v_1_ru93b"
+    },
+    {
+      "path": "components/frame/message-bubble.tsx",
+      "fromBlock": "b_DyKtjA82upS",
+      "fromKey": "v_1_ru93b"
+    },
+    {
+      "path": "components/futuristic-hud.tsx",
+      "fromBlock": "b_QvLHtaQKbGt",
+      "fromKey": "v_1_49bfe"
+    },
+    {
+      "path": "components/hub/consciousness-terminal.tsx",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "components/hub/harmonic-monitor.tsx",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "components/hub/ironmirror-logs.tsx",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "components/hub/mesh-status-panel.tsx",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "components/hub/singularity-hub.tsx",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "components/hub/threat-intel-panel.tsx",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "components/tech-id-card.tsx",
+      "fromBlock": "b_QvLHtaQKbGt",
+      "fromKey": "v_1_49bfe"
+    },
+    {
+      "path": "components/terminal/ascii-art.ts",
+      "fromBlock": "b_yOQARm6OtlK",
+      "fromKey": "v_1_lywuo"
+    },
+    {
+      "path": "components/ui/accessible-scroll-area.tsx",
+      "fromBlock": "b_xQa3skeRx7N",
+      "fromKey": "v_1_m5rwj"
+    },
+    {
+      "path": "components/ui/button.tsx",
+      "fromBlock": "b_iyEZsHKPX2f",
+      "fromKey": "v_1_1r0yy"
+    },
+    {
+      "path": "components/ui/card.tsx",
+      "fromBlock": "b_iyEZsHKPX2f",
+      "fromKey": "v_1_1r0yy"
+    },
+    {
+      "path": "components/ui/input.tsx",
+      "fromBlock": "b_iyEZsHKPX2f",
+      "fromKey": "v_1_1r0yy"
+    },
+    {
+      "path": "components/ui/tabs.tsx",
+      "fromBlock": "b_iyEZsHKPX2f",
+      "fromKey": "v_1_1r0yy"
+    },
+    {
+      "path": "components/ui/theme-toggle.tsx",
+      "fromBlock": "b_yq7GN4G1zAR",
+      "fromKey": "v_1_ayojb"
+    },
+    {
+      "path": "components/workspace/frame-manager.tsx",
+      "fromBlock": "b_DyKtjA82upS",
+      "fromKey": "v_1_ru93b"
+    },
+    {
+      "path": "components/workspace/signal-frame.tsx",
+      "fromBlock": "b_DyKtjA82upS",
+      "fromKey": "v_1_ru93b"
+    },
+    {
+      "path": "dashboard.tsx",
+      "fromBlock": "b_QvLHtaQKbGt",
+      "fromKey": "v_1_49bfe"
+    },
+    {
+      "path": "docs/CORS-ORIGINS-GUIDE.md",
+      "fromBlock": "b_PXwxXoWTaco",
+      "fromKey": "v_1_qmfs5"
+    },
+    {
+      "path": "docs/QUICK-START.md",
+      "fromBlock": "b_PXwxXoWTaco",
+      "fromKey": "v_1_qmfs5"
+    },
+    {
+      "path": "hooks/use-keyboard-shortcuts.ts",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "hooks/use-screen-reader.ts",
+      "fromBlock": "b_xQa3skeRx7N",
+      "fromKey": "v_1_m5rwj"
+    },
+    {
+      "path": "hooks/useConsciousPhoneSuite.ts",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "hooks/useFrame.ts",
+      "fromBlock": "b_DyKtjA82upS",
+      "fromKey": "v_1_ru93b"
+    },
+    {
+      "path": "hooks/usePureConsciousness.ts",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "hooks/useRealPhoneSuite.ts",
+      "fromBlock": "b_4LLSCNBqlBv",
+      "fromKey": "v_1_59dsy"
+    },
+    {
+      "path": "hooks/useWebADB.ts",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "lib/AI_Multiplexer.ts",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "lib/ConsciousTerminal.ts",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "lib/WhisperMesh.ts",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "lib/beastwagon/telemetry-simulator.ts",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "lib/bridge.ts",
+      "fromBlock": "b_DyKtjA82upS",
+      "fromKey": "v_1_ru93b"
+    },
+    {
+      "path": "lib/config/environment-validator.ts",
+      "fromBlock": "b_PXwxXoWTaco",
+      "fromKey": "v_1_qmfs5"
+    },
+    {
+      "path": "lib/config/hub-config.ts",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "lib/consciousness/biofeedback-bridge.ts",
+      "fromBlock": "b_hM2qXBB1STq",
+      "fromKey": "v_1_o0kce"
+    },
+    {
+      "path": "lib/consciousness/biometric-authentication.ts",
+      "fromBlock": "b_gNbgXQR7Vjd",
+      "fromKey": "v_1_a4odq"
+    },
+    {
+      "path": "lib/consciousness/biometric-glyph-authentication.ts",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "lib/consciousness/coherence-stabilizer.ts",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "lib/consciousness/enhanced-command-parser.ts",
+      "fromBlock": "b_jsWBZXiBwxG",
+      "fromKey": "v_1_78bfq"
+    },
+    {
+      "path": "lib/consciousness/enhanced-flow-engine.ts",
+      "fromBlock": "b_jsWBZXiBwxG",
+      "fromKey": "v_1_78bfq"
+    },
+    {
+      "path": "lib/consciousness/glyph-dsl-compiler.ts",
+      "fromBlock": "b_hM2qXBB1STq",
+      "fromKey": "v_1_o0kce"
+    },
+    {
+      "path": "lib/consciousness/phone-suite-consciousness-bridge.ts",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "lib/consciousness/signalframe-flow-engine.ts",
+      "fromBlock": "b_jsWBZXiBwxG",
+      "fromKey": "v_1_78bfq"
+    },
+    {
+      "path": "lib/database/local-config.ts",
+      "fromBlock": "b_iyEZsHKPX2f",
+      "fromKey": "v_1_1r0yy"
+    },
+    {
+      "path": "lib/deployment/deployment-config.ts",
+      "fromBlock": "b_iyEZsHKPX2f",
+      "fromKey": "v_1_1r0yy"
+    },
+    {
+      "path": "lib/heimdal/advanced-threat-detection.ts",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "lib/heimdal/enhanced-threat-detection.ts",
+      "fromBlock": "b_gNbgXQR7Vjd",
+      "fromKey": "v_1_a4odq"
+    },
+    {
+      "path": "lib/markdown.ts",
+      "fromBlock": "b_DyKtjA82upS",
+      "fromKey": "v_1_ru93b"
+    },
+    {
+      "path": "lib/mobile/graphene-bridge.ts",
+      "fromBlock": "b_iyEZsHKPX2f",
+      "fromKey": "v_1_1r0yy"
+    },
+    {
+      "path": "lib/mossberta/digital-ion-cannon.tsx",
+      "fromBlock": "b_4LLSCNBqlBv",
+      "fromKey": "v_1_59dsy"
+    },
+    {
+      "path": "lib/networking/whisper-mesh.ts",
+      "fromBlock": "b_iyEZsHKPX2f",
+      "fromKey": "v_1_1r0yy"
+    },
+    {
+      "path": "lib/phonesuite/core/BioFieldPulseScanner.ts",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "lib/phonesuite/core/EchoSyncCommsRelay.ts",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "lib/phonesuite/core/PhoneLockProtocol.ts",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "lib/phonesuite/core/ResonantCallShield.ts",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "lib/phonesuite/system/AdaptiveNetworkRelay.ts",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "lib/phonesuite/system/AirgapPulseDrop.ts",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "lib/runpod/synthetic-mesh-node.ts",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "lib/security/cors-manager.ts",
+      "fromBlock": "b_PXwxXoWTaco",
+      "fromKey": "v_1_qmfs5"
+    },
+    {
+      "path": "lib/system-toast.ts",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "lib/theme-context.tsx",
+      "fromBlock": "b_yq7GN4G1zAR",
+      "fromKey": "v_1_ayojb"
+    },
+    {
+      "path": "lib/webadb/browser-adb-bridge.ts",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "lib/webadb/pure-consciousness-bridge.ts",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "llm_harness_config.md",
+      "fromBlock": "b_6hnkQMxJriu",
+      "fromKey": "v_1_scdee"
+    },
+    {
+      "path": "modules/GhostlightControlPanel.tsx",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "modules/ghostnode/AI_Multiplexer.ts",
+      "fromBlock": "b_gNbgXQR7Vjd",
+      "fromKey": "v_1_a4odq"
+    },
+    {
+      "path": "public/3cgrc.jpg",
+      "fromBlock": "b_dq0mdbBNpZ3",
+      "fromKey": "v_1_iunq3"
+    },
+    {
+      "path": "public/apehp.jpg",
+      "fromBlock": "b_dq0mdbBNpZ3",
+      "fromKey": "v_1_iunq3"
+    },
+    {
+      "path": "public/assets/3d/texture_earth.png",
+      "fromBlock": "b_1XSnPwlbzSS",
+      "fromKey": "v_1_4b6kk"
+    },
+    {
+      "path": "public/diverse-avatars.png",
+      "fromBlock": "b_QvLHtaQKbGt",
+      "fromKey": "v_1_49bfe"
+    },
+    {
+      "path": "public/diverse-group.png",
+      "fromBlock": "b_QvLHtaQKbGt",
+      "fromKey": "v_1_49bfe"
+    },
+    {
+      "path": "public/generic-icon.png",
+      "fromBlock": "b_QvLHtaQKbGt",
+      "fromKey": "v_1_49bfe"
+    },
+    {
+      "path": "public/o0yzl.jpg",
+      "fromBlock": "b_dq0mdbBNpZ3",
+      "fromKey": "v_1_iunq3"
+    },
+    {
+      "path": "public/packz.jpg",
+      "fromBlock": "b_dq0mdbBNpZ3",
+      "fromKey": "v_1_iunq3"
+    },
+    {
+      "path": "public/rzcj0.jpg",
+      "fromBlock": "b_dq0mdbBNpZ3",
+      "fromKey": "v_1_iunq3"
+    },
+    {
+      "path": "public/vzqjy.jpg",
+      "fromBlock": "b_dq0mdbBNpZ3",
+      "fromKey": "v_1_iunq3"
+    },
+    {
+      "path": "recovery/S3V3N_RECOVERY_PACK_v1.json",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "recovery/S3V3N_RECOVERY_README.md",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "runtime/ghostlight_bridge.ts",
+      "fromBlock": "b_6hnkQMxJriu",
+      "fromKey": "v_1_scdee"
+    },
+    {
+      "path": "scripts/configure-origins.sh",
+      "fromBlock": "b_PXwxXoWTaco",
+      "fromKey": "v_1_qmfs5"
+    },
+    {
+      "path": "scripts/create-ai-multiplexer-tables.sql",
+      "fromBlock": "b_gNbgXQR7Vjd",
+      "fromKey": "v_1_a4odq"
+    },
+    {
+      "path": "scripts/create-enhanced-heimdal-tables.sql",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "scripts/create-tables.sql",
+      "fromBlock": "b_0rrLiUuSCFS",
+      "fromKey": "v_1_owqcq"
+    },
+    {
+      "path": "scripts/generate-keys.sh",
+      "fromBlock": "b_PXwxXoWTaco",
+      "fromKey": "v_1_qmfs5"
+    },
+    {
+      "path": "scripts/harmonic-resonance-scanner.py",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "scripts/image-forensics-analyzer.py",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "scripts/quantum-harmonic-shadow-encoder.py",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "scripts/scan-ghostlight-redis.ts",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "scripts/scan-upstash-redis.ts",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "scripts/setup-environment.sh",
+      "fromBlock": "b_PXwxXoWTaco",
+      "fromKey": "v_1_qmfs5"
+    },
+    {
+      "path": "scripts/validate-environment.js",
+      "fromBlock": "b_PXwxXoWTaco",
+      "fromKey": "v_1_qmfs5"
+    },
+    {
+      "path": "suppression-logs/core/logs/ghostlight-signal-confirmed.json",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "suppression-logs/core/logs/suppressors-fail-again.json",
+      "fromBlock": "b_IPDIFOSM1Ls",
+      "fromKey": "v_1_5r0sa"
+    },
+    {
+      "path": "tailwind.config.ts",
+      "fromBlock": "b_R4mLtw3zWU1",
+      "fromKey": "v_1_pqvnz_s3"
+    },
+    {
+      "path": "thread_router.ts",
+      "fromBlock": "b_6hnkQMxJriu",
+      "fromKey": "v_1_scdee"
+    },
+    {
+      "path": "types/agent.ts",
+      "fromBlock": "b_6hnkQMxJriu",
+      "fromKey": "v_1_scdee"
+    },
+    {
+      "path": "types/frame.ts",
+      "fromBlock": "b_DyKtjA82upS",
+      "fromKey": "v_1_ru93b"
+    },
+    {
+      "path": "types/routing.ts",
+      "fromBlock": "b_6hnkQMxJriu",
+      "fromKey": "v_1_scdee"
+    },
+    {
+      "path": "vault/obsidian-test-notes/01-consciousness-research.md",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "vault/obsidian-test-notes/02-harmonic-frequencies.md",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "vault/obsidian-test-notes/03-glyph-authentication.md",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    },
+    {
+      "path": "vault/obsidian-test-notes/04-operation-notes.md",
+      "fromBlock": "b_XxyiSG20WzC",
+      "fromKey": "v_1_ryomg"
+    }
+  ]
+}
