@@ -1,0 +1,13 @@
+{
+  "label": "latest",
+  "ordinal": 381,
+  "sourceVersionKey": "v_1_v3bgt_s3",
+  "blockId": "b_LppD5xft8gc",
+  "createdAt": "2026-01-27T00:54:59.317Z",
+  "meta_id": null,
+  "fileCount": 333,
+  "scrubbedPaths": [
+    ".env.local"
+  ],
+  "note": "Secret-bearing env files scrubbed to key names only."
+}
